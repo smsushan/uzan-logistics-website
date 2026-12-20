@@ -4,8 +4,19 @@ Launch page for [Uzan Logistics](https://uzanlogistics.com), a freight company c
 
 Live: https://uzanlogistics.com
 
+![Closed container doors with the launch countdown](screenshots/desktop.png)
+
+Visitors land on a shipping container with its doors shut. Breaking the seal swings the doors open and shows the launch page inside.
+
+![Launch page after the doors open](screenshots/desktop-open.jpg)
+
+On a phone the container stretches to fit the screen:
+
+<img src="screenshots/mobile.png" alt="Mobile view of the container doors" width="300">
+
 ## What's on the page
 
+- Container door intro with a "break the seal" button
 - Countdown to the launch date
 - Contact line with phone and email
 - Visitor counter
@@ -24,10 +35,11 @@ Plain HTML, CSS and JavaScript in a single file. No build step and no framework,
 | `favicon.ico` | Browser tab icon (16 and 32 px) |
 | `apple-touch-icon.png` | Home screen icon for iOS (180 px) |
 | `og-image.jpg` | Preview image for social shares (1200 × 630) |
+| `screenshots/` | Images used in this README, not needed on the server |
 
 ## Deploy
 
-Upload the four files to the web root (`public_html` on cPanel). Nothing else is needed.
+Upload the four site files to the web root (`public_html` on cPanel). Nothing else is needed.
 
 ## Credits
 
